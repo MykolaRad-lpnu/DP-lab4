@@ -1,0 +1,12 @@
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\bin\Debug\net8.0\SharedData.deps.json
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\bin\Debug\net8.0\SharedData.dll
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\bin\Debug\net8.0\SharedData.pdb
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\SharedData.GeneratedMSBuildEditorConfig.editorconfig
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\SharedData.AssemblyInfoInputs.cache
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\SharedData.AssemblyInfo.cs
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\SharedData.csproj.CoreCompileInputs.cache
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\SharedData.dll
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\refint\SharedData.dll
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\SharedData.pdb
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\ref\SharedData.dll
+D:\Універ\4 курс\7 семестр\Декларативне програмування\Лабораторна робота №4\Lab_4\SharedData\obj\Debug\net8.0\SharedData.csproj.AssemblyReference.cache
